@@ -18,7 +18,6 @@
 	},
 /area/mainship/squads/general)
 "aac" = (
-<<<<<<< HEAD
 /obj/structure/rack/nometal,
 /obj/item/roller,
 /obj/item/roller,
@@ -34,14 +33,6 @@
 /obj/item/reagent_containers/food/drinks/bottle/eggnog,
 /turf/open/floor/mainship/sterile/dark,
 /area/mainship/medical/upper_medical)
-=======
-/obj/machinery/light/mainship,
-/obj/machinery/vending/tool,
-/turf/open/floor/mainship/orange{
-	dir = 10
-	},
-/area/mainship/squads/squad_engineer)
->>>>>>> master
 "aad" = (
 /obj/effect/turf_decal/warning_stripes/thin{
 	dir = 8
@@ -142,7 +133,6 @@
 /turf/open/floor/mainship/sterile/dark,
 /area/mainship/medical/lounge)
 "aaq" = (
-<<<<<<< HEAD
 /obj/effect/turf_decal/warning_stripes/thin,
 /obj/structure/flora/tree/pine/xmas/presents,
 /obj/effect/spawner/random/misc/present{
@@ -198,31 +188,6 @@
 	dir = 9
 	},
 /area/mainship/command/cic)
-=======
-/obj/machinery/marine_selector/gear/engi,
-/turf/open/floor/mainship/orange,
-/area/mainship/squads/squad_engineer)
-"aar" = (
-/obj/machinery/marine_selector/clothes/engi,
-/turf/open/floor/mainship/orange,
-/area/mainship/squads/squad_engineer)
-"aas" = (
-/obj/machinery/light/mainship,
-/obj/machinery/vending/tool,
-/turf/open/floor/mainship/orange{
-	dir = 6
-	},
-/area/mainship/squads/squad_engineer)
-"aat" = (
-/obj/structure/sign/poster{
-	dir = 4
-	},
-/obj/machinery/vending/engivend,
-/turf/open/floor/mainship/orange{
-	dir = 8
-	},
-/area/mainship/squads/squad_engineer)
->>>>>>> master
 "aau" = (
 /obj/effect/turf_decal/trimline/blue/corner{
 	dir = 4
@@ -275,7 +240,6 @@
 /turf/open/floor/redtwo,
 /area/mainship/living/courtroom)
 "aaB" = (
-<<<<<<< HEAD
 /obj/effect/turf_decal/trimline/dark_blue/filled/line,
 /obj/effect/turf_decal/trimline/dark_blue/filled/line,
 /obj/effect/turf_decal/trimline/dark_blue/filled/line,
@@ -286,13 +250,6 @@
 	dir = 1
 	},
 /area/mainship/hallways/upper_hallway)
-=======
-/obj/machinery/vending/engivend,
-/turf/open/floor/mainship/orange{
-	dir = 4
-	},
-/area/mainship/squads/squad_engineer)
->>>>>>> master
 "aaC" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/simple/supply/hidden/layer1,
@@ -554,7 +511,6 @@
 /turf/open/floor/mainship/mono,
 /area/mainship/hallways/hangar_lower)
 "abm" = (
-<<<<<<< HEAD
 /obj/machinery/camera/autoname{
 	dir = 2
 	},
@@ -565,14 +521,6 @@
 	dir = 1
 	},
 /area/mainship/squads/general)
-=======
-/obj/structure/cable,
-/obj/machinery/vending/engivend,
-/turf/open/floor/mainship/orange{
-	dir = 4
-	},
-/area/mainship/squads/squad_engineer)
->>>>>>> master
 "abn" = (
 /obj/machinery/vending/weapon,
 /turf/open/floor/mainship/black/full,
@@ -1107,7 +1055,6 @@
 	},
 /area/mainship/living/briefing)
 "acB" = (
-<<<<<<< HEAD
 /obj/structure/prop/holidays/stocking{
 	pixel_y = 26
 	},
@@ -1128,19 +1075,6 @@
 	},
 /turf/open/floor/mainship/floor,
 /area/mainship/hallways/hangar)
-=======
-/obj/machinery/marine_selector/gear/engi,
-/turf/open/floor/mainship/orange{
-	dir = 1
-	},
-/area/mainship/squads/squad_engineer)
-"acC" = (
-/obj/machinery/marine_selector/clothes/engi,
-/turf/open/floor/mainship/orange{
-	dir = 1
-	},
-/area/mainship/squads/squad_engineer)
->>>>>>> master
 "acD" = (
 /turf/open/floor/mainship/sterile/white,
 /area/mainship/living/commandbunks)
@@ -1229,7 +1163,6 @@
 /turf/open/floor/mainship/floor,
 /area/mainship/squads/general)
 "acO" = (
-<<<<<<< HEAD
 /obj/structure/prop/holidays/stocking{
 	pixel_y = 26
 	},
@@ -1237,15 +1170,6 @@
 	dir = 1
 	},
 /area/mainship/hallways/upper_hallway)
-=======
-/obj/machinery/power/apc/mainship,
-/obj/structure/cable,
-/obj/machinery/marine_selector/clothes/engi,
-/turf/open/floor/mainship/orange{
-	dir = 1
-	},
-/area/mainship/squads/squad_engineer)
->>>>>>> master
 "acP" = (
 /obj/structure/table/mainship/nometal,
 /obj/machinery/chem_dispenser/beer{
@@ -1353,7 +1277,6 @@
 	},
 /area/mainship/command/cic)
 "add" = (
-<<<<<<< HEAD
 /obj/structure/closet/secure_closet/engineering_personal,
 /obj/item/storage/backpack/marine/engineerpack,
 /obj/structure/prop/holidays/stocking{
@@ -1361,16 +1284,6 @@
 	},
 /turf/open/floor/mainship/mono,
 /area/mainship/engineering/upper_engineering)
-=======
-/obj/machinery/light/mainship{
-	dir = 1
-	},
-/obj/machinery/vending/tool,
-/turf/open/floor/mainship/orange{
-	dir = 5
-	},
-/area/mainship/squads/squad_engineer)
->>>>>>> master
 "ade" = (
 /obj/machinery/light/mainship,
 /turf/open/floor/plating/mainship,
@@ -1497,7 +1410,6 @@
 /turf/closed/wall/mainship/outer,
 /area/mainship/hallways/lower_ert)
 "adx" = (
-<<<<<<< HEAD
 /obj/structure/prop/holidays/stocking{
 	pixel_y = 26
 	},
@@ -1505,16 +1417,6 @@
 	dir = 1
 	},
 /area/mainship/hallways/upper_hallway)
-=======
-/obj/machinery/light/mainship{
-	dir = 1
-	},
-/obj/machinery/vending/tool,
-/turf/open/floor/mainship/orange{
-	dir = 9
-	},
-/area/mainship/squads/squad_engineer)
->>>>>>> master
 "ady" = (
 /obj/machinery/door/window/secure/bridge/aidoor,
 /obj/machinery/light/red,
@@ -2087,6 +1989,14 @@
 	},
 /turf/open/floor/mainship/blue/full,
 /area/mainship/living/briefing)
+"afc" = (
+/obj/structure/transport/linear/public,
+/obj/machinery/elevator_control_panel/directional/north{
+	linked_elevator_id = "hangar";
+	req_one_access = list(3,2,7,12,40,43,47,49)
+	},
+/turf/open/floor/plating,
+/area/mainship/hallways/repair_bay)
 "afd" = (
 /obj/structure/bed/chair/comfy,
 /obj/machinery/power/apc/mainship,
@@ -4753,6 +4663,23 @@
 /obj/machinery/door/firedoor,
 /turf/open/floor/mainship/floor,
 /area/mainship/living/bridgebunks)
+"alK" = (
+/obj/machinery/door/poddoor/railing/opened{
+	dir = 8;
+	transport_linked_id = "hangar"
+	},
+/obj/effect/turf_decal/warning_stripes/thin{
+	dir = 8
+	},
+/obj/machinery/button/elevator/directional/south{
+	id = "hangar";
+	req_access = null;
+	req_one_access = list(3,2,7,12,40,43,47,49)
+	},
+/turf/open/floor/mainship/black{
+	dir = 9
+	},
+/area/mainship/hallways/repair_bay)
 "alL" = (
 /turf/open/floor/prison/kitchen,
 /area/mainship/living/grunt_rnr)
@@ -4818,13 +4745,18 @@
 	},
 /area/mainship/living/commandbunks)
 "alV" = (
-/obj/structure/transport/linear/public,
-/obj/machinery/elevator_control_panel/directional/north{
-	linked_elevator_id = "hangar";
+/obj/effect/turf_decal/warning_stripes/thin{
+	dir = 8
+	},
+/obj/machinery/button/elevator/directional/east{
+	id = "hangar";
+	req_access = null;
 	req_one_access = list(3,2,7,12,40,43,47,49)
 	},
-/turf/open/floor/plating,
-/area/mainship/hallways/repair_bay)
+/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden,
+/obj/machinery/atmospherics/pipe/simple/supply/hidden/layer1,
+/turf/open/floor/mainship/floor,
+/area/mainship/hallways/hangar)
 "alW" = (
 /obj/machinery/loadout_vendor,
 /turf/open/floor/mainship/mono,
@@ -5811,6 +5743,13 @@
 	},
 /turf/open/floor/mainship/mono,
 /area/mainship/living/grunt_rnr)
+"aot" = (
+/obj/machinery/light/mainship,
+/obj/machinery/vending/tool,
+/turf/open/floor/mainship/orange{
+	dir = 10
+	},
+/area/mainship/squads/squad_engineer)
 "aou" = (
 /obj/structure/table/mainship/nometal,
 /obj/effect/spawner/random/food_or_drink/christmas_food,
@@ -6686,6 +6625,12 @@
 	},
 /turf/open/floor/plating,
 /area/mainship/hallways/hangar)
+"aqB" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/living/chapel)
 "aqC" = (
 /obj/structure/noticeboard,
 /obj/effect/soundplayer/deltaplayer,
@@ -6791,11 +6736,11 @@
 /turf/open/floor/urban_wood,
 /area/mainship/command/corporateliaison)
 "aqP" = (
-/obj/effect/spawner/random/food_or_drink/christmas_food,
-/turf/open/floor/mainship/orange/corner{
-	dir = 8
+/obj/structure/prop/holidays/wreath{
+	dir = 6
 	},
-/area/mainship/squads/squad_engineer)
+/turf/closed/wall/mainship,
+/area/mainship/squads/factory)
 "aqQ" = (
 /obj/structure/bed/bunkbed,
 /obj/effect/landmark/start/job/pilotofficer,
@@ -6805,12 +6750,11 @@
 /turf/open/floor/wood,
 /area/mainship/living/pilotbunks)
 "aqR" = (
-/obj/structure/cable,
-/obj/effect/spawner/random/food_or_drink/christmas_food,
-/turf/open/floor/mainship/sterile/corner{
-	dir = 1
+/obj/structure/prop/holidays/wreath{
+	dir = 6
 	},
-/area/mainship/squads/squad_corpsman)
+/turf/closed/wall/mainship/outer,
+/area/mainship/hallways/hangar_lower)
 "aqS" = (
 /obj/structure/platform_decoration,
 /turf/open/floor/mainship/mono,
@@ -6842,6 +6786,10 @@
 	dir = 4
 	},
 /area/mainship/medical/medical_science)
+"aqX" = (
+/obj/machinery/marine_selector/gear/engi,
+/turf/open/floor/mainship/orange,
+/area/mainship/squads/squad_engineer)
 "aqY" = (
 /turf/open/floor/tile/damaged/panel,
 /area/mainship/shipboard/brig)
@@ -7285,18 +7233,11 @@
 /turf/open/floor/plating,
 /area/mainship/hallways/repair_bay)
 "asf" = (
-/obj/effect/turf_decal/warning_stripes/thin{
-	dir = 8
+/obj/structure/prop/holidays/wreath{
+	dir = 6
 	},
-/obj/machinery/button/elevator/directional/east{
-	id = "hangar";
-	req_access = null;
-	req_one_access = list(3,2,7,12,40,43,47,49)
-	},
-/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden,
-/obj/machinery/atmospherics/pipe/simple/supply/hidden/layer1,
-/turf/open/floor/mainship/floor,
-/area/mainship/hallways/hangar)
+/turf/closed/wall/mainship/white,
+/area/mainship/medical/lower_medical)
 "asg" = (
 /obj/item/prop/dogtag/pfcjim,
 /turf/open/floor/grass,
@@ -7975,10 +7916,20 @@
 /obj/machinery/microwave,
 /turf/open/floor/mainship/mono,
 /area/mainship/living/courtroom)
+"atT" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship/white/outer,
+/area/mainship/medical/lower_medical)
 "atU" = (
 /obj/structure/window/framed/mainship,
 /turf/open/floor/mainship/mono,
 /area/mainship/command/telecomms)
+"atV" = (
+/obj/machinery/marine_selector/clothes/engi,
+/turf/open/floor/mainship/orange,
+/area/mainship/squads/squad_engineer)
 "atW" = (
 /obj/effect/turf_decal/trimline/yellow/filled/line{
 	dir = 5
@@ -9313,6 +9264,12 @@
 /obj/machinery/atmospherics/pipe/manifold/supply/hidden/layer1,
 /turf/open/floor/mainship/mono,
 /area/mainship/engineering/upper_engineering)
+"axf" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/command/self_destruct)
 "axg" = (
 /obj/effect/turf_decal/warning_stripes/box/small{
 	dir = 1
@@ -11401,6 +11358,12 @@
 	},
 /turf/open/floor/mainship/mono,
 /area/mainship/hallways/lower_hallway)
+"aCv" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship/outer,
+/area/mainship/squads/squad_gunner)
 "aCw" = (
 /obj/structure/table/mainship/nometal,
 /obj/machinery/computer/med_data/laptop{
@@ -11923,6 +11886,13 @@
 	},
 /turf/open/floor/wood,
 /area/mainship/living/pilotbunks)
+"aDO" = (
+/obj/machinery/light/mainship,
+/obj/machinery/vending/tool,
+/turf/open/floor/mainship/orange{
+	dir = 6
+	},
+/area/mainship/squads/squad_engineer)
 "aDP" = (
 /turf/open/floor/mainship/red/full,
 /area/mainship/command/cic)
@@ -11951,6 +11921,15 @@
 	},
 /turf/open/floor/mainship/mono,
 /area/mainship/hallways/hangar/droppod)
+"aDU" = (
+/obj/structure/sign/poster{
+	dir = 4
+	},
+/obj/machinery/vending/engivend,
+/turf/open/floor/mainship/orange{
+	dir = 8
+	},
+/area/mainship/squads/squad_engineer)
 "aDV" = (
 /obj/structure/table/mainship/nometal,
 /obj/item/storage/firstaid/regular{
@@ -12026,6 +12005,11 @@
 	},
 /turf/open/floor/mainship/mono,
 /area/mainship/shipboard/brig)
+"aEc" = (
+/turf/open/floor/mainship/orange/corner{
+	dir = 8
+	},
+/area/mainship/squads/squad_engineer)
 "aEd" = (
 /obj/effect/turf_decal/warning_stripes/thin{
 	dir = 6;
@@ -12174,6 +12158,12 @@
 "aEz" = (
 /turf/open/space/basic,
 /area/mainship/shipboard/weapon_room)
+"aEA" = (
+/obj/machinery/vending/engivend,
+/turf/open/floor/mainship/orange{
+	dir = 4
+	},
+/area/mainship/squads/squad_engineer)
 "aEB" = (
 /obj/structure/bed/chair/sofa/right{
 	dir = 1
@@ -12461,6 +12451,13 @@
 /obj/effect/turf_decal/warning_stripes/smartgunner,
 /turf/open/floor/mainship/black,
 /area/mainship/squads/general)
+"aFq" = (
+/obj/structure/cable,
+/obj/machinery/vending/engivend,
+/turf/open/floor/mainship/orange{
+	dir = 4
+	},
+/area/mainship/squads/squad_engineer)
 "aFr" = (
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/secure/bridge,
@@ -12487,6 +12484,15 @@
 	},
 /turf/open/floor/mainship/orange,
 /area/mainship/engineering/upper_engineering)
+"aFv" = (
+/obj/machinery/light/mainship{
+	dir = 1
+	},
+/obj/machinery/vending/tool,
+/turf/open/floor/mainship/orange{
+	dir = 9
+	},
+/area/mainship/squads/squad_engineer)
 "aFw" = (
 /obj/structure/stairs/seamless{
 	dir = 1
@@ -12677,6 +12683,12 @@
 	dir = 4
 	},
 /area/mainship/hallways/hangar)
+"aFW" = (
+/obj/machinery/marine_selector/gear/engi,
+/turf/open/floor/mainship/orange{
+	dir = 1
+	},
+/area/mainship/squads/squad_engineer)
 "aFX" = (
 /obj/effect/turf_decal/trimline/dark_red/filled/line{
 	dir = 4
@@ -12764,6 +12776,12 @@
 /obj/structure/cable,
 /turf/open/floor/mainship,
 /area/mainship/squads/squad_corpsman)
+"aGg" = (
+/obj/machinery/marine_selector/clothes/engi,
+/turf/open/floor/mainship/orange{
+	dir = 1
+	},
+/area/mainship/squads/squad_engineer)
 "aGh" = (
 /turf/open/floor/mainship/silver{
 	dir = 9
@@ -12790,6 +12808,14 @@
 "aGm" = (
 /turf/open/floor/wood,
 /area/mainship/living/grunt_rnr)
+"aGn" = (
+/obj/machinery/power/apc/mainship,
+/obj/structure/cable,
+/obj/machinery/marine_selector/clothes/engi,
+/turf/open/floor/mainship/orange{
+	dir = 1
+	},
+/area/mainship/squads/squad_engineer)
 "aGo" = (
 /obj/structure/bed/chair/nometal,
 /obj/structure/cable,
@@ -12841,6 +12867,15 @@
 	},
 /turf/open/floor/mainship/mono,
 /area/mainship/living/starboard_garden)
+"aGw" = (
+/obj/machinery/light/mainship{
+	dir = 1
+	},
+/obj/machinery/vending/tool,
+/turf/open/floor/mainship/orange{
+	dir = 5
+	},
+/area/mainship/squads/squad_engineer)
 "aGx" = (
 /obj/structure/table/wood/fancy,
 /obj/structure/prop/urban/misc/coffeestuff/coffeemachine2{
@@ -12930,6 +12965,12 @@
 	},
 /turf/open/floor/mainship/blue/full,
 /area/mainship/command/cic)
+"aGJ" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/squads/squad_engineer)
 "aGK" = (
 /obj/structure/rack,
 /obj/item/reagent_containers/glass/bucket/janibucket,
@@ -13225,6 +13266,12 @@
 /obj/machinery/seed_extractor,
 /turf/open/floor/grass,
 /area/mainship/living/grunt_rnr)
+"aHD" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship/outer,
+/area/mainship/squads/squad_corpsman)
 "aHE" = (
 /obj/structure/window/reinforced{
 	dir = 8
@@ -13313,6 +13360,12 @@
 	},
 /turf/open/floor/plating/plating_catwalk,
 /area/mainship/engineering/upper_engine_monitoring)
+"aHO" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/hallways/hangar/droppod)
 "aHP" = (
 /obj/structure/cable,
 /turf/open/floor/mainship/black/corner{
@@ -13330,6 +13383,12 @@
 "aHS" = (
 /turf/open/floor/mainship/mono,
 /area/mainship/squads/factory)
+"aHT" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/hallways/hangar_lower)
 "aHU" = (
 /obj/effect/soundplayer/deltaplayer,
 /turf/closed/wall/mainship/white/outer,
@@ -13509,12 +13568,30 @@
 	dir = 8
 	},
 /area/mainship/hallways/hangar/droppod)
+"aIp" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship/white,
+/area/mainship/medical/lounge)
+"aIq" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship/white,
+/area/mainship/medical/chemistry)
 "aIr" = (
 /obj/effect/turf_decal/warning_stripes/thin{
 	dir = 9
 	},
 /turf/open/floor/mainship/black/full,
 /area/mainship/command/self_destruct)
+"aIs" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/living/commandbunks)
 "aIt" = (
 /obj/effect/turf_decal/warning_stripes/thick{
 	dir = 9
@@ -13552,6 +13629,18 @@
 /obj/structure/window/full,
 /turf/open/floor/wood/fancy,
 /area/mainship/living/commandbunks)
+"aIy" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/command/corporateliaison)
+"aIz" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/command/cic)
 "aIA" = (
 /obj/effect/turf_decal/warning_stripes/thin{
 	dir = 1;
@@ -13650,6 +13739,12 @@
 /obj/structure/closet/cabinet,
 /turf/open/floor/wood,
 /area/mainship/medical/lounge)
+"aIO" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship/white/outer,
+/area/mainship/hallways/upper_hallway)
 "aIP" = (
 /obj/structure/table/mainship/nometal,
 /obj/item/paper,
@@ -13670,9 +13765,27 @@
 	dir = 10
 	},
 /area/mainship/hallways/hangar_lower)
+"aIS" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship/outer,
+/area/mainship/hallways/upper_hallway)
 "aIT" = (
 /turf/open/floor/wood/alt_two,
 /area/mainship/living/field_command_bunks)
+"aIU" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/living/field_command_bunks)
+"aIV" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/living/bridgebunks)
 "aIW" = (
 /obj/effect/turf_decal/warning_stripes/thin,
 /obj/machinery/landinglight/cas{
@@ -13729,6 +13842,18 @@
 	dir = 6
 	},
 /area/mainship/hallways/hangar_lower)
+"aJc" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/squads/general)
+"aJd" = (
+/obj/structure/prop/holidays/wreath{
+	dir = 6
+	},
+/turf/closed/wall/mainship,
+/area/mainship/living/grunt_rnr)
 "aJe" = (
 /obj/effect/turf_decal/warning_stripes/thin,
 /obj/effect/turf_decal/warning_stripes/thin{
@@ -16119,23 +16244,6 @@
 	dir = 1
 	},
 /area/mainship/hallways/hangar)
-"aPK" = (
-/obj/machinery/door/poddoor/railing/opened{
-	dir = 8;
-	transport_linked_id = "hangar"
-	},
-/obj/effect/turf_decal/warning_stripes/thin{
-	dir = 8
-	},
-/obj/machinery/button/elevator/directional/south{
-	id = "hangar";
-	req_access = null;
-	req_one_access = list(3,2,7,12,40,43,47,49)
-	},
-/turf/open/floor/mainship/black{
-	dir = 9
-	},
-/area/mainship/hallways/repair_bay)
 "aPL" = (
 /obj/structure/bed/chair/nometal{
 	dir = 8
@@ -36976,7 +37084,7 @@ ayL
 aap
 vQO
 ayb
-agf
+aIp
 aFh
 arN
 aXy
@@ -37778,7 +37886,7 @@ aCR
 qFc
 aCR
 aMz
-arF
+asf
 eoV
 gFa
 vrj
@@ -37895,7 +38003,7 @@ aca
 ajb
 aOx
 aLE
-alV
+afc
 aKw
 aKw
 aKw
@@ -37910,7 +38018,7 @@ aZo
 aZo
 aZo
 azL
-arF
+asf
 rSf
 csD
 sgT
@@ -38325,7 +38433,7 @@ mYo
 arF
 mYo
 arF
-akC
+atT
 agY
 mBY
 auf
@@ -38443,7 +38551,7 @@ nNw
 aIX
 vxK
 aLE
-aPK
+alK
 aPc
 aPc
 aPc
@@ -38579,7 +38687,7 @@ aXj
 aca
 aRM
 aBn
-aLE
+aHT
 bnp
 alX
 aYg
@@ -38599,7 +38707,7 @@ gST
 aWL
 arF
 aOs
-akC
+atT
 agY
 wDT
 tey
@@ -39048,7 +39156,7 @@ asi
 aTd
 kag
 aHl
-aFP
+axf
 aQy
 aOh
 aTD
@@ -39145,7 +39253,7 @@ aTG
 abr
 pFT
 aWL
-aiS
+aHO
 aJk
 aUf
 aUf
@@ -39165,7 +39273,7 @@ aoQ
 aHu
 agN
 aoh
-agN
+aqB
 aXS
 lyI
 aHi
@@ -39419,7 +39527,7 @@ asE
 ahc
 pRK
 akh
-aiS
+aHO
 jFj
 aUf
 aUf
@@ -40100,7 +40208,7 @@ axa
 axa
 axa
 axa
-axa
+aqR
 aGb
 tVs
 api
@@ -40809,7 +40917,7 @@ aTi
 aTi
 aTi
 aTi
-anH
+aqP
 aXS
 lyI
 anA
@@ -41103,7 +41211,7 @@ oLx
 xfv
 eWq
 iVB
-aFP
+axf
 aMV
 pGz
 aIr
@@ -41456,7 +41564,7 @@ aOI
 aHI
 avQ
 ayl
-aLE
+aHT
 aPP
 aku
 aku
@@ -42182,11 +42290,11 @@ amI
 axw
 aei
 aOp
-adx
-aat
+aFv
+aDU
 acy
-aat
-aac
+aDU
+aot
 aOp
 azQ
 azY
@@ -42319,11 +42427,11 @@ arK
 aKv
 aBO
 aer
-acB
+aFW
 aUj
 aPb
 aUj
-aaq
+aqX
 adu
 adu
 adu
@@ -42456,11 +42564,11 @@ aZT
 aBh
 aXh
 gBd
-acC
+aGg
 aKY
 aha
 aKY
-aar
+atV
 adu
 aMY
 amQ
@@ -42596,7 +42704,7 @@ gBd
 ats
 aow
 aIE
-aqP
+aEc
 aYU
 aTH
 aCZ
@@ -42725,7 +42833,7 @@ aGf
 aGf
 amN
 ajg
-aqR
+aLq
 kbA
 ajg
 aLq
@@ -42860,18 +42968,18 @@ aCI
 qFC
 aqu
 aCi
-ahN
+aHD
 aBz
 aGH
 aZT
 aGH
 aXh
 gBd
-acB
+aFW
 pRQ
 aha
 aue
-aaq
+aqX
 adu
 arv
 aPT
@@ -43003,19 +43111,19 @@ aKv
 arK
 aKv
 aBO
-aOp
-acO
+aGJ
+aGn
 bao
 aPb
 aUj
-aar
+atV
 adu
 adu
 adu
 adu
 agL
 agL
-agL
+aCv
 aRf
 aoc
 aKL
@@ -43141,11 +43249,11 @@ amW
 aQz
 aDG
 aOp
-add
-abm
+aGw
+aFq
 auO
-aaB
-aas
+aEA
+aDO
 aOp
 aJQ
 aTB
@@ -50270,7 +50378,7 @@ anU
 aBm
 alZ
 aZd
-aBm
+aIV
 aAP
 pao
 atF
@@ -50523,7 +50631,7 @@ jbW
 lWT
 aSh
 odY
-aLJ
+aJd
 fhU
 ach
 aXl
@@ -51247,7 +51355,7 @@ aRZ
 aGA
 bdA
 aEG
-aqK
+aIy
 aPk
 cMK
 aSG
@@ -51503,7 +51611,7 @@ ocS
 wKu
 aJS
 aiR
-aGl
+aIs
 alx
 azh
 aLi
@@ -52143,7 +52251,7 @@ kTh
 vtL
 rwe
 arT
-asf
+alV
 auw
 auw
 auw
@@ -52325,7 +52433,7 @@ aYK
 asO
 aJS
 aiR
-aGl
+aIs
 alx
 azh
 aOe
@@ -52754,7 +52862,7 @@ aLR
 aLR
 aLR
 aLR
-aUs
+aIz
 vNy
 azh
 aSG
@@ -53131,7 +53239,7 @@ pZR
 aGM
 apH
 aSM
-aHb
+aIq
 aRR
 cMK
 ayp
@@ -53249,7 +53357,7 @@ aYD
 aOv
 iSd
 aIQ
-ans
+aIO
 xlD
 dcY
 jvj
@@ -54071,7 +54179,7 @@ eaI
 umT
 iSd
 aJB
-aob
+aIS
 xlD
 qHi
 jvj
@@ -56716,7 +56824,7 @@ iTg
 aWe
 uBZ
 iTg
-aWe
+aJc
 aPk
 cMK
 apA
@@ -57518,7 +57626,7 @@ nxu
 aQp
 awi
 aCp
-agD
+aIU
 qIb
 aJo
 aIj
@@ -57675,7 +57783,7 @@ aWe
 aKD
 aCE
 aEr
-aWe
+aJc
 aeH
 aUT
 aHk
