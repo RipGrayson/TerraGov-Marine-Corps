@@ -713,3 +713,24 @@
 	worn_icon_state = "vsd_juggernaut_pyro"
 	inv_hide_flags = HIDEALLHAIR|HIDEEARS|HIDEMASK
 	soft_armor = list(MELEE = 60, BULLET = 75, LASER = 75, ENERGY = 60, BOMB = 60, BIO = 60, FIRE = 80, ACID = 40)
+
+/obj/item/clothing/head/grinch
+	name = "Grinch's Hair"
+	desc = "It looks and smells like it hasn't been washed in years."
+	icon_state = "grinchhair"
+	worn_icon_state = "none"
+	accuracy_mod = 0
+	soft_armor = list(MELEE = 70, BULLET = 15, LASER = 50, ENERGY = 10, BOMB = 55, BIO = 0, FIRE = 10, ACID = 125)
+	inventory_flags = COVEREYES|BLOCKSHARPOBJ
+	inv_hide_flags = HIDEEARS|HIDEEYES
+	cold_protection_flags = HEAD
+	heat_protection_flags = HEAD
+	min_cold_protection_temperature = HELMET_MIN_COLD_PROTECTION_TEMPERATURE
+	max_heat_protection_temperature = HELMET_MAX_HEAT_PROTECTION_TEMPERATURE
+	siemens_coefficient = 0.7
+	armor_features_flags = ARMOR_NO_DECAP
+	item_flags = DELONDROP
+
+/obj/item/clothing/head/grinch/Initialize(mapload)
+	. = ..()
+	ADD_TRAIT(src, TRAIT_NODROP, TRAIT_ACTUAL_CHRISTMAS_GRINCH)
